@@ -2188,6 +2188,7 @@ rules:
 - DOMAIN-SUFFIX,annas-archive.gd,✈️ ‍起飞
 - DOMAIN-SUFFIX,annas-archive.gl,✈️ ‍起飞
 - DOMAIN-SUFFIX,annas-archive.pk,✈️ ‍起飞
+- DOMAIN-SUFFIX,anntw.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,anobii.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,anonfiles.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,anonymouse.org,✈️ ‍起飞
@@ -2270,6 +2271,7 @@ rules:
 - DOMAIN-SUFFIX,asiansexdiary.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,asiaone.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,asiasociety.org,✈️ ‍起飞
+- DOMAIN-SUFFIX,asiatimes.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,ask.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,askstudent.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,askynz.net,✈️ ‍起飞
@@ -2524,10 +2526,12 @@ rules:
 - DOMAIN-SUFFIX,bullogger.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,bumingbai.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,bunbunhk.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,bunshun.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,busayari.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,business-humanrights.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,business.page,✈️ ‍起飞
 - DOMAIN-SUFFIX,businessinsider.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,businessinsider.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,businesstoday.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,busu.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,buygpt.pro,✈️ ‍起飞
@@ -2610,6 +2614,7 @@ rules:
 - DOMAIN-SUFFIX,cdn.softlayer.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,cdn.statically.io,✈️ ‍起飞
 - DOMAIN-SUFFIX,cdninstagram.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,cdns.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,cdp1998.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,cdp2006.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,cdpeu.org,✈️ ‍起飞
@@ -2650,6 +2655,8 @@ rules:
 - DOMAIN-SUFFIX,chenshan20042005.wordpress.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,cherrysave.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,chhongbi.org,✈️ ‍起飞
+- DOMAIN-SUFFIX,chiangraitimes.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,chibanippo.co.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,chii.in,✈️ ‍起飞
 - DOMAIN-SUFFIX,china-mmm.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,china-review.com.ua,✈️ ‍起飞
@@ -2707,6 +2714,7 @@ rules:
 - DOMAIN-SUFFIX,chromeexperiments.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,chromestatus.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,cht.com.tw,✈️ ‍起飞
+- DOMAIN-SUFFIX,chugoku-np.co.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,ci-en.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,cia.gov,✈️ ‍起飞
 - DOMAIN-SUFFIX,cici.com,✈️ ‍起飞
@@ -2758,6 +2766,7 @@ rules:
 - DOMAIN-SUFFIX,cnbbnews.wordpress.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,cnbeta.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,cnd.org,✈️ ‍起飞
+- DOMAIN-SUFFIX,cnews.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,cnnews.chosun.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,cnpolitics.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,cnyes.com,✈️ ‍起飞
@@ -2922,6 +2931,7 @@ rules:
 - DOMAIN-SUFFIX,devpn.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,devv.ai,✈️ ‍起飞
 - DOMAIN-SUFFIX,dh.net,✈️ ‍起飞
+- DOMAIN-SUFFIX,diamond.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,diaoyuislands.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,digiland.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,digisfera.com,✈️ ‍起飞
@@ -3443,6 +3453,7 @@ rules:
 - DOMAIN-SUFFIX,global.bing.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,global.ssl.fastly.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,globaljihad.net,✈️ ‍起飞
+- DOMAIN-SUFFIX,globalnewstv.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,globalrescue.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,globalvoices.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,globalvoicesonline.org,✈️ ‍起飞
@@ -3752,6 +3763,7 @@ rules:
 - DOMAIN-SUFFIX,guangming.com.my,✈️ ‍起飞
 - DOMAIN-SUFFIX,guishan.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,gumroad.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,gunosy.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,gunsamerica.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,gutteruncensored.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,gvlib.com,✈️ ‍起飞
@@ -3858,6 +3870,7 @@ rules:
 - DOMAIN-SUFFIX,hmvdigital.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,hnjhj.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,hojemacau.com.mo,✈️ ‍起飞
+- DOMAIN-SUFFIX,hokkaido-np.co.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,hola.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,hola.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,hole.thu.monster,✈️ ‍起飞
@@ -3936,6 +3949,7 @@ rules:
 - DOMAIN-SUFFIX,hyperbeam.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,hyperrate.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,hypothes.is,✈️ ‍起飞
+- DOMAIN-SUFFIX,i-meihua.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,i.111666.best,✈️ ‍起飞
 - DOMAIN-SUFFIX,i.lithium.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,i2p2.de,✈️ ‍起飞
@@ -4079,6 +4093,7 @@ rules:
 - DOMAIN-SUFFIX,ixquick.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,iyouport.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,iyouport.org,✈️ ‍起飞
+- DOMAIN-SUFFIX,j-cast.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,j.mp,✈️ ‍起飞
 - DOMAIN-SUFFIX,jable.tv,✈️ ‍起飞
 - DOMAIN-SUFFIX,jamestown.org,✈️ ‍起飞
@@ -4100,6 +4115,7 @@ rules:
 - DOMAIN-SUFFIX,javlibrary.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,javmobile.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,javseen.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,jbpress.ismedia.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,jcpenney.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,jex.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,jgoodies.com,✈️ ‍起飞
@@ -4146,6 +4162,7 @@ rules:
 - DOMAIN-SUFFIX,kagyuoffice.org.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,kakao.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,kanald.com.tr,✈️ ‍起飞
+- DOMAIN-SUFFIX,kanaloco.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,kannewyork.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,kanshifang.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,kantie.org,✈️ ‍起飞
@@ -4183,6 +4200,7 @@ rules:
 - DOMAIN-SUFFIX,kkbox.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,kknews.cc,✈️ ‍起飞
 - DOMAIN-SUFFIX,knowyourmeme.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,kobe-np.co.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,kobo.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,kobobooks.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,kompozer.net,✈️ ‍起飞
@@ -4202,6 +4220,7 @@ rules:
 - DOMAIN-SUFFIX,kwcg.ca,✈️ ‍起飞
 - DOMAIN-SUFFIX,kwongwah.com.my,✈️ ‍起飞
 - DOMAIN-SUFFIX,kxsw.life,✈️ ‍起飞
+- DOMAIN-SUFFIX,kyoto-np.co.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,kzaobao.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,kzeng.info,✈️ ‍起飞
 - DOMAIN-SUFFIX,lab.skk.moe,✈️ ‍起飞
@@ -4344,6 +4363,7 @@ rules:
 - DOMAIN-SUFFIX,madthumbs.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,mahjongsoul.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,main-ecnpaper-economist.content.pugpig.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,mainichi.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,maiplus.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,makemymood.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,mandiant.com,✈️ ‍起飞
@@ -4604,7 +4624,9 @@ rules:
 - DOMAIN-SUFFIX,newindianexpress.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,newmitbbs.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,news.ebc.net.tw,✈️ ‍起飞
+- DOMAIN-SUFFIX,news.livedoor.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,news.mt.co.kr,✈️ ‍起飞
+- DOMAIN-SUFFIX,news.ntv.co.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,news.seehua.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,news.tvbs.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,news.ycombinator.com,✈️ ‍起飞
@@ -4612,8 +4634,10 @@ rules:
 - DOMAIN-SUFFIX,news18.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,newsancai.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,newsblur.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,newsdig.tbs.co.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,newshub.co.nz,✈️ ‍起飞
 - DOMAIN-SUFFIX,newsmax.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,newspicks.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,newstamago.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,newstapa.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,newstatesman.com,✈️ ‍起飞
@@ -4643,6 +4667,7 @@ rules:
 - DOMAIN-SUFFIX,nic.gov,✈️ ‍起飞
 - DOMAIN-SUFFIX,nicoseiga.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,nicovideo.jp,✈️ ‍起飞
+- DOMAIN-SUFFIX,nifty.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,nightswatch.top,✈️ ‍起飞
 - DOMAIN-SUFFIX,nikke-en.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,nikke-jp.com,✈️ ‍起飞
@@ -4651,6 +4676,7 @@ rules:
 - DOMAIN-SUFFIX,nikkei.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,ninjaproxy.ninja,✈️ ‍起飞
 - DOMAIN-SUFFIX,nirsoft.net,✈️ ‍起飞
+- DOMAIN-SUFFIX,nishinippon.co.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,nitter.cc,✈️ ‍起飞
 - DOMAIN-SUFFIX,nitter.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,niu.moe,✈️ ‍起飞
@@ -4727,6 +4753,7 @@ rules:
 - DOMAIN-SUFFIX,okayfreedom.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,okcoin.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,okex.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,okinawatimes.co.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,okk.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,oklink.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,okpool.me,✈️ ‍起飞
@@ -4891,6 +4918,7 @@ rules:
 - DOMAIN-SUFFIX,pinterest.ph,✈️ ‍起飞
 - DOMAIN-SUFFIX,pinterest.pt,✈️ ‍起飞
 - DOMAIN-SUFFIX,pinterest.se,✈️ ‍起飞
+- DOMAIN-SUFFIX,pinview.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,pixeldrain.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,pixelqi.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,pixiv.net,✈️ ‍起飞
@@ -4959,6 +4987,7 @@ rules:
 - DOMAIN-SUFFIX,presentation.new,✈️ ‍起飞
 - DOMAIN-SUFFIX,presentationzen.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,president.ir,✈️ ‍起飞
+- DOMAIN-SUFFIX,president.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,presidentlee.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,prestige-av.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,primevideo.com,✈️ ‍起飞
@@ -5293,9 +5322,11 @@ rules:
 - DOMAIN-SUFFIX,slides.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,slides.new,✈️ ‍起飞
 - DOMAIN-SUFFIX,slideshare.net,✈️ ‍起飞
+- DOMAIN-SUFFIX,slownews.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,slutmoonbeam.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,sm-miracle.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,smartdnsproxy.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,smartnews.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,smh.com.au,✈️ ‍起飞
 - DOMAIN-SUFFIX,smn.news,✈️ ‍起飞
 - DOMAIN-SUFFIX,snapseed.com,✈️ ‍起飞
@@ -5477,6 +5508,7 @@ rules:
 - DOMAIN-SUFFIX,taiwanncf.org.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,taiwannews.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,taiwanonline.cc,✈️ ‍起飞
+- DOMAIN-SUFFIX,taiwantimes.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,taiwantoday.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,taiwantt.org.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,talkatone.com,✈️ ‍起飞
@@ -5491,6 +5523,7 @@ rules:
 - DOMAIN-SUFFIX,tapatalk.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,taptap.io,✈️ ‍起飞
 - DOMAIN-SUFFIX,tardigrade.io,✈️ ‍起飞
+- DOMAIN-SUFFIX,taronews.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,tarr.uspto.gov,✈️ ‍起飞
 - DOMAIN-SUFFIX,taup.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,taweet.com,✈️ ‍起飞
@@ -5531,6 +5564,9 @@ rules:
 - DOMAIN-SUFFIX,tg-me.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,tg.dev,✈️ ‍起飞
 - DOMAIN-SUFFIX,tgstat.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,thaiexaminer.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,thaipbsworld.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,thaipublica.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,the-sun.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,theatlantic.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,theatrum-belli.com,✈️ ‍起飞
@@ -5681,6 +5717,7 @@ rules:
 - DOMAIN-SUFFIX,token.im,✈️ ‍起飞
 - DOMAIN-SUFFIX,tokenlon.im,✈️ ‍起飞
 - DOMAIN-SUFFIX,tokenplus.app,✈️ ‍起飞
+- DOMAIN-SUFFIX,tokyo-np.co.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,tokyo-porn-tube.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,tokyocn.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,tomp3.cc,✈️ ‍起飞
@@ -5819,6 +5856,7 @@ rules:
 - DOMAIN-SUFFIX,twtkr.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,twttr.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,tx.me,✈️ ‍起飞
+- DOMAIN-SUFFIX,txbiz.tv-tokyo.co.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,tybio.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,tycool.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,typepad.com,✈️ ‍起飞
@@ -6184,6 +6222,7 @@ rules:
 - DOMAIN-SUFFIX,www.shadowsocks.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,www.wan-press.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,www.xicons.org,✈️ ‍起飞
+- DOMAIN-SUFFIX,www3.nhk.or.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,wxw.cat,✈️ ‍起飞
 - DOMAIN-SUFFIX,wxw.moe,✈️ ‍起飞
 - DOMAIN-SUFFIX,x-art.com,✈️ ‍起飞
@@ -6288,6 +6327,7 @@ rules:
 - DOMAIN-SUFFIX,yobit.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,yobt.tv,✈️ ‍起飞
 - DOMAIN-SUFFIX,yogichen.org,✈️ ‍起飞
+- DOMAIN-SUFFIX,yomiuri.co.jp,✈️ ‍起飞
 - DOMAIN-SUFFIX,you-get.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,you.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,youjizz.com,✈️ ‍起飞
